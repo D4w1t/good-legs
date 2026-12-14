@@ -18,6 +18,8 @@ npx eas-cli@latest <cmd>    # EAS builds, submits, and updates (use instead of b
 
 ## Expo
 
+- Use NativeWind 5.0.0-rc.0 with react-native-css 3.1.0-rc.0 and Tailwind 4. Import root global.css once in src/app/_layout.tsx.
+
 - Expo ships breaking changes every SDK release, so don't trust memory. Before touching an Expo, EAS, or React Native API, check the `expo` major version in `package.json` and read `https://docs.expo.dev/versions/v<major>.0.0/`. For anything else, start from https://docs.expo.dev/llms.txt and follow its links.
 - Routes live in `src/app/`: every file is a screen and `_layout.tsx` files define navigators. API routes are `src/app/api/*+api.ts`. Keep components, hooks, and utils outside `src/app/`.
 - `ios/` and `android/` are generated. Never create or edit them by hand; configure native behavior in `app.json` and config plugins.
